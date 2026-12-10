@@ -1,0 +1,2075 @@
+{
+ "year": "2026-27",
+ "updated": "2026-12-10",
+ "states": [
+  {
+   "state": "AK",
+   "name": "Alaska",
+   "agency": "Alaska Department of Fish and Game",
+   "regulationsURL": "https://www.adfg.alaska.gov/index.cfm?adfg=hunting.main",
+   "verified": false,
+   "seasons": []
+  },
+  {
+   "state": "AL",
+   "name": "Alabama",
+   "agency": "Alabama Wildlife and Freshwater Fisheries",
+   "regulationsURL": "https://www.outdooralabama.com/hunting/seasons-and-bag-limits",
+   "checked": "2026-12-10",
+   "verified": true,
+   "seasons": [
+    {
+     "id": "al-deer-archery-de",
+     "species": "deer",
+     "name": "Deer Archery (Zones D & E)",
+     "start": "2026-10-01",
+     "end": "2027-01-27",
+     "notes": "Antlered bucks only from Jan. 16.",
+     "source": "https://www.outdooralabama.com/seasons-and-bag-limits/deer-season"
+    },
+    {
+     "id": "al-deer-archery-abc",
+     "species": "deer",
+     "name": "Deer Archery (Zones A, B, C)",
+     "start": "2026-10-15",
+     "end": "2027-02-10",
+     "notes": "Zone B is bucks only Oct. 15–24.",
+     "source": "https://www.outdooralabama.com/seasons-and-bag-limits/deer-season"
+    },
+    {
+     "id": "al-deer-youth-de",
+     "species": "deer",
+     "name": "Youth Deer Gun (Zones D & E)",
+     "start": "2026-10-30",
+     "end": "2026-11-02",
+     "notes": "Under 16.",
+     "source": "https://www.outdooralabama.com/seasons-and-bag-limits/deer-season"
+    },
+    {
+     "id": "al-deer-muzzleloader-de",
+     "species": "deer",
+     "name": "Special Muzzleloader (Zones D & E)",
+     "start": "2026-11-02",
+     "end": "2026-11-06",
+     "notes": "",
+     "source": "https://www.outdooralabama.com/seasons-and-bag-limits/deer-season"
+    },
+    {
+     "id": "al-deer-gun-de",
+     "species": "deer",
+     "name": "Deer Gun (Zones D & E)",
+     "start": "2026-11-07",
+     "end": "2027-01-27",
+     "notes": "Antler and either-sex days vary; see regulations.",
+     "source": "https://www.outdooralabama.com/seasons-and-bag-limits/deer-season"
+    },
+    {
+     "id": "al-deer-youth-abc",
+     "species": "deer",
+     "name": "Youth Deer Gun (Zones A, B, C)",
+     "start": "2026-11-13",
+     "end": "2026-11-16",
+     "notes": "Under 16.",
+     "source": "https://www.outdooralabama.com/seasons-and-bag-limits/deer-season"
+    },
+    {
+     "id": "al-deer-muzzleloader-abc",
+     "species": "deer",
+     "name": "Special Muzzleloader (Zones A, B, C)",
+     "start": "2026-11-16",
+     "end": "2026-11-20",
+     "notes": "",
+     "source": "https://www.outdooralabama.com/seasons-and-bag-limits/deer-season"
+    },
+    {
+     "id": "al-deer-gun-abc",
+     "species": "deer",
+     "name": "Deer Gun (Zones A, B, C)",
+     "start": "2026-11-21",
+     "end": "2027-02-10",
+     "notes": "Private land; public land and Zone C days differ.",
+     "source": "https://www.outdooralabama.com/seasons-and-bag-limits/deer-season"
+    },
+    {
+     "id": "al-turkey-fall",
+     "species": "turkey",
+     "name": "Fall Turkey (Zone 3)",
+     "start": "2026-11-14",
+     "end": "2026-11-22",
+     "notes": "Reopens Dec. 12–27. No decoys.",
+     "source": "https://www.outdooralabama.com/seasons-and-bag-limits/turkey-season"
+    },
+    {
+     "id": "al-turkey-spring-youth",
+     "species": "turkey",
+     "name": "Youth Spring Turkey",
+     "start": "2027-03-13",
+     "end": "2027-03-14",
+     "notes": "Zones 1 and 3. Zone 2: Mar. 20–21.",
+     "source": "https://www.outdooralabama.com/seasons-and-bag-limits/turkey-season"
+    },
+    {
+     "id": "al-turkey-spring",
+     "species": "turkey",
+     "name": "Spring Turkey",
+     "start": "2027-03-20",
+     "end": "2027-05-03",
+     "notes": "Zone 2 opens Mar. 27.",
+     "source": "https://www.outdooralabama.com/seasons-and-bag-limits/turkey-season"
+    }
+   ]
+  },
+  {
+   "state": "AR",
+   "name": "Arkansas",
+   "agency": "Arkansas Game and Fish Commission",
+   "regulationsURL": "https://www.agfc.com/hunting/deer/deer-seasons-and-limits-by-zone/",
+   "checked": "2026-12-10",
+   "verified": true,
+   "seasons": [
+    {
+     "id": "ar-deer-archery-early",
+     "species": "deer",
+     "name": "Early Buck-Only Archery",
+     "start": "2026-08-29",
+     "end": "2026-08-31",
+     "notes": "All zones.",
+     "source": "https://www.agfc.com/hunting/deer/deer-seasons-and-limits-by-zone/"
+    },
+    {
+     "id": "ar-bear-archery",
+     "species": "bear",
+     "name": "Bear Archery",
+     "start": "2026-09-09",
+     "end": "2026-11-30",
+     "notes": "Bear Zones 1 and 2.",
+     "source": "https://www.agfc.com/hunting/more-game/bear/bear-seasons-and-limits/"
+    },
+    {
+     "id": "ar-deer-archery",
+     "species": "deer",
+     "name": "Deer Archery",
+     "start": "2026-09-26",
+     "end": "2027-02-28",
+     "notes": "All zones.",
+     "source": "https://www.agfc.com/hunting/deer/deer-seasons-and-limits-by-zone/"
+    },
+    {
+     "id": "ar-deer-alt-firearms",
+     "species": "deer",
+     "name": "Alternative Firearms Deer",
+     "start": "2026-10-17",
+     "end": "2026-10-25",
+     "notes": "Closed in Zones 4 and 5. Some zones reopen in December.",
+     "source": "https://www.agfc.com/hunting/deer/deer-seasons-and-limits-by-zone/"
+    },
+    {
+     "id": "ar-deer-youth",
+     "species": "deer",
+     "name": "Youth Modern Gun Deer",
+     "start": "2026-11-07",
+     "end": "2026-11-08",
+     "notes": "Also Jan. 2–3, 2027.",
+     "source": "https://www.agfc.com/hunting/deer/deer-seasons-and-limits-by-zone/"
+    },
+    {
+     "id": "ar-deer-modern-gun",
+     "species": "deer",
+     "name": "Modern Gun Deer",
+     "start": "2026-11-14",
+     "end": "2026-12-06",
+     "notes": "Zones 1, 2, 3, 6, 7, 8, 10, 11. Closing date varies by zone (Nov. 22 to Dec. 28); most zones reopen Dec. 26–28.",
+     "source": "https://www.agfc.com/hunting/deer/deer-seasons-and-limits-by-zone/"
+    },
+    {
+     "id": "ar-bear-modern-gun",
+     "species": "bear",
+     "name": "Bear Modern Gun",
+     "start": "2026-11-14",
+     "end": "2026-11-30",
+     "notes": "Bear Zones 1 and 2. Zones 3, 4, 5, 5A: Dec. 19–25.",
+     "source": "https://www.agfc.com/hunting/more-game/bear/bear-seasons-and-limits/"
+    },
+    {
+     "id": "ar-turkey-spring-youth",
+     "species": "turkey",
+     "name": "Youth Spring Turkey",
+     "start": "2027-04-10",
+     "end": "2027-04-11",
+     "notes": "Turkey Zones 1, 1A, 2, 2A.",
+     "source": "https://www.agfc.com/hunting/turkey/turkey-dates-rules-regulations/"
+    },
+    {
+     "id": "ar-turkey-spring",
+     "species": "turkey",
+     "name": "Spring Turkey",
+     "start": "2027-04-05",
+     "end": "2027-05-09",
+     "notes": "Varies by turkey zone: Zone 3 Apr. 5–25, Zone 2 Apr. 12–May 2, Zone 1 Apr. 19–May 9.",
+     "source": "https://www.agfc.com/hunting/turkey/turkey-dates-rules-regulations/"
+    }
+   ]
+  },
+  {
+   "state": "AZ",
+   "name": "Arizona",
+   "agency": "Arizona Game and Fish Department",
+   "regulationsURL": "https://www.azgfd.com/hunting/",
+   "verified": false,
+   "seasons": []
+  },
+  {
+   "state": "CA",
+   "name": "California",
+   "agency": "California Department of Fish and Wildlife",
+   "regulationsURL": "https://wildlife.ca.gov/Hunting",
+   "verified": false,
+   "seasons": []
+  },
+  {
+   "state": "CO",
+   "name": "Colorado",
+   "agency": "Colorado Parks and Wildlife",
+   "regulationsURL": "https://cpw.state.co.us/hunting/big-game",
+   "verified": false,
+   "seasons": []
+  },
+  {
+   "state": "CT",
+   "name": "Connecticut",
+   "agency": "Connecticut DEEP Wildlife Division",
+   "regulationsURL": "https://portal.ct.gov/deep/hunting/2026-connecticut-hunting-and-trapping-guide/deer-hunting",
+   "checked": "2026-12-10",
+   "verified": true,
+   "seasons": [
+    {
+     "id": "ct-deer-archery",
+     "species": "deer",
+     "name": "Deer Archery",
+     "start": "2026-09-15",
+     "end": "2026-12-31",
+     "notes": "Private land. State land closes Nov. 18 – Dec. 22 except bowhunting-only areas.",
+     "source": "https://portal.ct.gov/deep/hunting/2026-connecticut-hunting-and-trapping-guide/deer-hunting"
+    },
+    {
+     "id": "ct-turkey-fall-archery",
+     "species": "turkey",
+     "name": "Fall Turkey Archery",
+     "start": "2026-09-15",
+     "end": "2026-12-31",
+     "notes": "Private land; state land matches deer archery.",
+     "source": "https://portal.ct.gov/deep/hunting/2026-connecticut-hunting-and-trapping-guide/wild-turkey-hunting"
+    },
+    {
+     "id": "ct-turkey-fall-firearms",
+     "species": "turkey",
+     "name": "Fall Turkey Firearms",
+     "start": "2026-10-03",
+     "end": "2026-10-31",
+     "notes": "",
+     "source": "https://portal.ct.gov/deep/hunting/2026-connecticut-hunting-and-trapping-guide/wild-turkey-hunting"
+    },
+    {
+     "id": "ct-deer-junior",
+     "species": "deer",
+     "name": "Junior Deer Hunter Training Days",
+     "start": "2026-11-07",
+     "end": "2026-11-14",
+     "notes": "No Sunday hunting on state land.",
+     "source": "https://portal.ct.gov/deep/hunting/2026-connecticut-hunting-and-trapping-guide/deer-hunting"
+    },
+    {
+     "id": "ct-deer-firearms",
+     "species": "deer",
+     "name": "Deer Firearms",
+     "start": "2026-11-18",
+     "end": "2026-12-08",
+     "notes": "Private land shotgun/rifle and state land shotgun.",
+     "source": "https://portal.ct.gov/deep/hunting/2026-connecticut-hunting-and-trapping-guide/deer-hunting"
+    },
+    {
+     "id": "ct-deer-muzzleloader",
+     "species": "deer",
+     "name": "Deer Muzzleloader",
+     "start": "2026-12-09",
+     "end": "2026-12-31",
+     "notes": "Private land. State land closes Dec. 22.",
+     "source": "https://portal.ct.gov/deep/hunting/2026-connecticut-hunting-and-trapping-guide/deer-hunting"
+    }
+   ]
+  },
+  {
+   "state": "DE",
+   "name": "Delaware",
+   "agency": "Delaware DNREC Fish & Wildlife",
+   "regulationsURL": "https://dnrec.delaware.gov/fish-wildlife/hunting/seasons/",
+   "verified": false,
+   "seasons": []
+  },
+  {
+   "state": "FL",
+   "name": "Florida",
+   "agency": "Florida Fish and Wildlife Conservation Commission",
+   "regulationsURL": "https://myfwc.com/hunting/season-dates/",
+   "checked": "2026-12-10",
+   "verified": true,
+   "seasons": [
+    {
+     "id": "fl-deer-archery-a",
+     "species": "deer",
+     "name": "Deer Archery (Zone A)",
+     "start": "2026-08-01",
+     "end": "2026-08-30",
+     "notes": "",
+     "source": "https://myfwc.com/hunting/season-dates/"
+    },
+    {
+     "id": "fl-deer-muzzleloader-a",
+     "species": "deer",
+     "name": "Deer Muzzleloading Gun (Zone A)",
+     "start": "2026-09-05",
+     "end": "2026-09-18",
+     "notes": "",
+     "source": "https://myfwc.com/hunting/season-dates/"
+    },
+    {
+     "id": "fl-deer-gun-a",
+     "species": "deer",
+     "name": "Deer General Gun (Zone A)",
+     "start": "2026-09-19",
+     "end": "2027-01-03",
+     "notes": "Closed Oct. 19 – Nov. 20.",
+     "source": "https://myfwc.com/hunting/season-dates/"
+    },
+    {
+     "id": "fl-deer-youth-a",
+     "species": "deer",
+     "name": "Youth Deer Weekend (Zone A)",
+     "start": "2026-09-12",
+     "end": "2026-09-13",
+     "notes": "",
+     "source": "https://myfwc.com/hunting/season-dates/"
+    },
+    {
+     "id": "fl-turkey-fall-a",
+     "species": "turkey",
+     "name": "Fall Turkey (Zone A)",
+     "start": "2026-10-05",
+     "end": "2027-01-03",
+     "notes": "Closed Oct. 19 – Nov. 20.",
+     "source": "https://myfwc.com/hunting/season-dates/"
+    },
+    {
+     "id": "fl-deer-archery-b",
+     "species": "deer",
+     "name": "Deer Archery (Zone B)",
+     "start": "2026-10-17",
+     "end": "2026-11-15",
+     "notes": "",
+     "source": "https://myfwc.com/hunting/season-dates/"
+    },
+    {
+     "id": "fl-deer-muzzleloader-b",
+     "species": "deer",
+     "name": "Deer Muzzleloading Gun (Zone B)",
+     "start": "2026-11-21",
+     "end": "2026-12-04",
+     "notes": "",
+     "source": "https://myfwc.com/hunting/season-dates/"
+    },
+    {
+     "id": "fl-deer-gun-b",
+     "species": "deer",
+     "name": "Deer General Gun (Zone B)",
+     "start": "2026-12-05",
+     "end": "2027-02-21",
+     "notes": "",
+     "source": "https://myfwc.com/hunting/season-dates/"
+    },
+    {
+     "id": "fl-deer-youth-b",
+     "species": "deer",
+     "name": "Youth Deer Weekend (Zone B)",
+     "start": "2026-11-28",
+     "end": "2026-11-29",
+     "notes": "",
+     "source": "https://myfwc.com/hunting/season-dates/"
+    },
+    {
+     "id": "fl-turkey-fall-b",
+     "species": "turkey",
+     "name": "Fall Turkey (Zone B)",
+     "start": "2026-12-05",
+     "end": "2027-01-31",
+     "notes": "",
+     "source": "https://myfwc.com/hunting/season-dates/"
+    },
+    {
+     "id": "fl-deer-archery-c",
+     "species": "deer",
+     "name": "Deer Archery (Zone C)",
+     "start": "2026-09-19",
+     "end": "2026-10-18",
+     "notes": "",
+     "source": "https://myfwc.com/hunting/season-dates/"
+    },
+    {
+     "id": "fl-deer-muzzleloader-c",
+     "species": "deer",
+     "name": "Deer Muzzleloading Gun (Zone C)",
+     "start": "2026-10-24",
+     "end": "2026-11-06",
+     "notes": "",
+     "source": "https://myfwc.com/hunting/season-dates/"
+    },
+    {
+     "id": "fl-deer-gun-c",
+     "species": "deer",
+     "name": "Deer General Gun (Zone C)",
+     "start": "2026-11-07",
+     "end": "2027-01-24",
+     "notes": "",
+     "source": "https://myfwc.com/hunting/season-dates/"
+    },
+    {
+     "id": "fl-deer-youth-c",
+     "species": "deer",
+     "name": "Youth Deer Weekend (Zone C)",
+     "start": "2026-10-31",
+     "end": "2026-11-01",
+     "notes": "",
+     "source": "https://myfwc.com/hunting/season-dates/"
+    },
+    {
+     "id": "fl-turkey-fall-c",
+     "species": "turkey",
+     "name": "Fall Turkey (Zone C)",
+     "start": "2026-11-07",
+     "end": "2027-01-03",
+     "notes": "",
+     "source": "https://myfwc.com/hunting/season-dates/"
+    },
+    {
+     "id": "fl-deer-archery-d",
+     "species": "deer",
+     "name": "Deer Archery (Zone D)",
+     "start": "2026-10-24",
+     "end": "2026-11-25",
+     "notes": "",
+     "source": "https://myfwc.com/hunting/season-dates/"
+    },
+    {
+     "id": "fl-deer-muzzleloader-d",
+     "species": "deer",
+     "name": "Deer Muzzleloading Gun (Zone D)",
+     "start": "2026-12-05",
+     "end": "2026-12-11",
+     "notes": "Also Feb. 22–28.",
+     "source": "https://myfwc.com/hunting/season-dates/"
+    },
+    {
+     "id": "fl-deer-gun-d",
+     "species": "deer",
+     "name": "Deer General Gun (Zone D)",
+     "start": "2026-11-26",
+     "end": "2027-02-21",
+     "notes": "Nov. 26–29, then Dec. 12 – Feb. 21.",
+     "source": "https://myfwc.com/hunting/season-dates/"
+    },
+    {
+     "id": "fl-deer-youth-d",
+     "species": "deer",
+     "name": "Youth Deer Weekend (Zone D)",
+     "start": "2026-12-05",
+     "end": "2026-12-06",
+     "notes": "",
+     "source": "https://myfwc.com/hunting/season-dates/"
+    },
+    {
+     "id": "fl-turkey-fall-d",
+     "species": "turkey",
+     "name": "Fall Turkey (Zone D)",
+     "start": "2026-11-26",
+     "end": "2027-01-17",
+     "notes": "Nov. 26–29, then Dec. 12 – Jan. 17.",
+     "source": "https://myfwc.com/hunting/season-dates/"
+    },
+    {
+     "id": "fl-turkey-spring-south",
+     "species": "turkey",
+     "name": "Spring Turkey (South of SR 70)",
+     "start": "2027-03-06",
+     "end": "2027-04-11",
+     "notes": "Youth hunt Feb. 26 – Mar. 1.",
+     "source": "https://myfwc.com/hunting/season-dates/"
+    },
+    {
+     "id": "fl-turkey-spring-north",
+     "species": "turkey",
+     "name": "Spring Turkey (North of SR 70)",
+     "start": "2027-03-20",
+     "end": "2027-04-25",
+     "notes": "Youth hunt Mar. 12–15.",
+     "source": "https://myfwc.com/hunting/season-dates/"
+    }
+   ]
+  },
+  {
+   "state": "GA",
+   "name": "Georgia",
+   "agency": "Georgia DNR Wildlife Resources",
+   "regulationsURL": "https://georgiawildlife.com/hunting/hunter-resources",
+   "verified": false,
+   "seasons": []
+  },
+  {
+   "state": "HI",
+   "name": "Hawaii",
+   "agency": "Hawaii DLNR Division of Forestry and Wildlife",
+   "regulationsURL": "https://dlnr.hawaii.gov/recreation/hunting/",
+   "verified": false,
+   "seasons": []
+  },
+  {
+   "state": "IA",
+   "name": "Iowa",
+   "agency": "Iowa DNR",
+   "regulationsURL": "https://www.iowadnr.gov/hunting/hunting-season-dates",
+   "checked": "2026-12-10",
+   "verified": true,
+   "seasons": [
+    {
+     "id": "ia-deer-youth",
+     "species": "deer",
+     "name": "Youth & Disabled Hunter Deer",
+     "start": "2026-09-19",
+     "end": "2026-10-04",
+     "notes": "",
+     "source": "https://www.iowadnr.gov/hunting/hunting-season-dates"
+    },
+    {
+     "id": "ia-deer-archery-early",
+     "species": "deer",
+     "name": "Archery Deer (Early)",
+     "start": "2026-10-01",
+     "end": "2026-12-04",
+     "notes": "",
+     "source": "https://www.iowadnr.gov/hunting/hunting-season-dates"
+    },
+    {
+     "id": "ia-deer-muzzleloader-early",
+     "species": "deer",
+     "name": "Early Muzzleloader Deer",
+     "start": "2026-10-17",
+     "end": "2026-10-25",
+     "notes": "",
+     "source": "https://www.iowadnr.gov/hunting/hunting-season-dates"
+    },
+    {
+     "id": "ia-deer-shotgun-1",
+     "species": "deer",
+     "name": "Shotgun Deer (Season 1)",
+     "start": "2026-12-05",
+     "end": "2026-12-09",
+     "notes": "",
+     "source": "https://www.iowadnr.gov/hunting/hunting-season-dates"
+    },
+    {
+     "id": "ia-deer-shotgun-2",
+     "species": "deer",
+     "name": "Shotgun Deer (Season 2)",
+     "start": "2026-12-12",
+     "end": "2026-12-20",
+     "notes": "",
+     "source": "https://www.iowadnr.gov/hunting/hunting-season-dates"
+    },
+    {
+     "id": "ia-deer-archery-late",
+     "species": "deer",
+     "name": "Archery Deer (Late)",
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "notes": "",
+     "source": "https://www.iowadnr.gov/hunting/hunting-season-dates"
+    },
+    {
+     "id": "ia-deer-muzzleloader-late",
+     "species": "deer",
+     "name": "Late Muzzleloader Deer",
+     "start": "2026-12-21",
+     "end": "2027-01-10",
+     "notes": "",
+     "source": "https://www.iowadnr.gov/hunting/hunting-season-dates"
+    },
+    {
+     "id": "ia-turkey-fall",
+     "species": "turkey",
+     "name": "Fall Turkey (Gun/Bow)",
+     "start": "2026-10-12",
+     "end": "2026-12-04",
+     "notes": "Resident archery-only fall turkey: Oct. 1 – Dec. 4 and Dec. 21 – Jan. 10.",
+     "source": "https://www.iowadnr.gov/hunting/hunting-season-dates"
+    },
+    {
+     "id": "ia-turkey-spring-youth",
+     "species": "turkey",
+     "name": "Spring Turkey (Youth)",
+     "start": "2027-04-09",
+     "end": "2027-04-11",
+     "notes": "Residents only.",
+     "source": "https://www.iowadnr.gov/hunting/hunting-season-dates"
+    },
+    {
+     "id": "ia-turkey-spring",
+     "species": "turkey",
+     "name": "Spring Turkey (Gun/Bow)",
+     "start": "2027-04-12",
+     "end": "2027-05-16",
+     "notes": "Four seasons: Apr. 12–15, 16–20, 21–27, Apr. 28–May 16.",
+     "source": "https://www.iowadnr.gov/hunting/hunting-season-dates"
+    }
+   ]
+  },
+  {
+   "state": "ID",
+   "name": "Idaho",
+   "agency": "Idaho Fish and Game",
+   "regulationsURL": "https://idfg.idaho.gov/hunt",
+   "verified": false,
+   "seasons": []
+  },
+  {
+   "state": "IL",
+   "name": "Illinois",
+   "agency": "Illinois DNR",
+   "regulationsURL": "https://dnr.illinois.gov/hunting/deerhunting.html",
+   "checked": "2026-12-10",
+   "verified": true,
+   "seasons": [
+    {
+     "id": "il-deer-archery",
+     "species": "deer",
+     "name": "Archery Deer",
+     "start": "2026-10-01",
+     "end": "2027-01-17",
+     "notes": "Closed in counties with firearm seasons during Nov. 20–22 and Dec. 3–6. Open throughout in Cook, DuPage, Lake and eastern Kane.",
+     "source": "https://dnr.illinois.gov/hunting/deerarcheryinformation.html"
+    },
+    {
+     "id": "il-deer-firearm-1",
+     "species": "deer",
+     "name": "First Firearm Deer",
+     "start": "2026-11-20",
+     "end": "2026-11-22",
+     "notes": "",
+     "source": "https://dnr.illinois.gov/hunting/deerfirearmmuzzleloader.html"
+    },
+    {
+     "id": "il-deer-firearm-2",
+     "species": "deer",
+     "name": "Second Firearm Deer",
+     "start": "2026-12-03",
+     "end": "2026-12-06",
+     "notes": "",
+     "source": "https://dnr.illinois.gov/hunting/deerfirearmmuzzleloader.html"
+    },
+    {
+     "id": "il-deer-muzzleloader",
+     "species": "deer",
+     "name": "Muzzleloader-Only Deer",
+     "start": "2026-12-11",
+     "end": "2026-12-13",
+     "notes": "",
+     "source": "https://dnr.illinois.gov/hunting/deerfirearmmuzzleloader.html"
+    },
+    {
+     "id": "il-turkey-fall-archery",
+     "species": "turkey",
+     "name": "Fall Archery Turkey",
+     "start": "2026-10-01",
+     "end": "2027-01-17",
+     "notes": "Closed during firearm deer seasons in counties open to firearm deer.",
+     "source": "https://dnr.illinois.gov/hunting/turkey/turkeyseasonsdeadlinesavailablepermits.html"
+    },
+    {
+     "id": "il-turkey-fall-gun",
+     "species": "turkey",
+     "name": "Fall Shotgun Turkey",
+     "start": "2026-10-24",
+     "end": "2026-11-01",
+     "notes": "Open counties only.",
+     "source": "https://dnr.illinois.gov/hunting/turkey/turkeyseasonsdeadlinesavailablepermits.html"
+    },
+    {
+     "id": "il-turkey-spring-south",
+     "species": "turkey",
+     "name": "Spring Turkey (South Zone)",
+     "start": "2027-04-05",
+     "end": "2027-05-06",
+     "notes": "Five permit seasons: Apr. 5–9, 10–15, 16–21, 22–28, Apr. 29–May 6.",
+     "source": "https://dnr.illinois.gov/hunting/spring-turkey-program.html"
+    },
+    {
+     "id": "il-turkey-spring-north",
+     "species": "turkey",
+     "name": "Spring Turkey (North Zone)",
+     "start": "2027-04-12",
+     "end": "2027-05-13",
+     "notes": "Five permit seasons: Apr. 12–16, 17–22, 23–28, Apr. 29–May 5, May 6–13.",
+     "source": "https://dnr.illinois.gov/hunting/spring-turkey-program.html"
+    }
+   ]
+  },
+  {
+   "state": "IN",
+   "name": "Indiana",
+   "agency": "Indiana DNR Fish & Wildlife",
+   "regulationsURL": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/deer-hunting/deer-hunting-seasons",
+   "checked": "2026-12-10",
+   "verified": true,
+   "seasons": [
+    {
+     "id": "in-deer-youth",
+     "species": "deer",
+     "name": "Youth Deer",
+     "start": "2026-09-26",
+     "end": "2026-09-27",
+     "notes": "Statewide.",
+     "source": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/deer-hunting/deer-hunting-seasons"
+    },
+    {
+     "id": "in-deer-archery",
+     "species": "deer",
+     "name": "Archery Deer",
+     "start": "2026-10-01",
+     "end": "2027-01-03",
+     "notes": "Statewide.",
+     "source": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/deer-hunting/deer-hunting-seasons"
+    },
+    {
+     "id": "in-deer-firearms",
+     "species": "deer",
+     "name": "Firearms Deer",
+     "start": "2026-11-14",
+     "end": "2026-11-29",
+     "notes": "Statewide.",
+     "source": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/deer-hunting/deer-hunting-seasons"
+    },
+    {
+     "id": "in-deer-muzzleloader",
+     "species": "deer",
+     "name": "Muzzleloader Deer",
+     "start": "2026-12-05",
+     "end": "2026-12-20",
+     "notes": "Statewide.",
+     "source": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/deer-hunting/deer-hunting-seasons"
+    }
+   ]
+  },
+  {
+   "state": "KS",
+   "name": "Kansas",
+   "agency": "Kansas Department of Wildlife and Parks",
+   "regulationsURL": "https://ksoutdoors.gov/Hunting/When-to-Hunt/Big-Game",
+   "verified": false,
+   "seasons": []
+  },
+  {
+   "state": "KY",
+   "name": "Kentucky",
+   "agency": "Kentucky Department of Fish & Wildlife",
+   "regulationsURL": "https://fw.ky.gov/Hunt/Pages/ky-hunting-fishing-seasons-planner.aspx",
+   "checked": "2026-12-10",
+   "verified": true,
+   "seasons": [
+    {
+     "id": "ky-deer-archery",
+     "species": "deer",
+     "name": "Deer Archery",
+     "start": "2026-09-05",
+     "end": "2027-01-18",
+     "notes": "",
+     "source": "https://fw.ky.gov/Hunt/Pages/ky-hunting-fishing-seasons-planner.aspx"
+    },
+    {
+     "id": "ky-deer-crossbow",
+     "species": "deer",
+     "name": "Deer Crossbow",
+     "start": "2026-09-19",
+     "end": "2027-01-18",
+     "notes": "Youth and seniors may use crossbows from Sept. 5.",
+     "source": "https://fw.ky.gov/Hunt/Pages/ky-hunting-fishing-seasons-planner.aspx"
+    },
+    {
+     "id": "ky-turkey-fall-archery",
+     "species": "turkey",
+     "name": "Fall Turkey Archery",
+     "start": "2026-09-05",
+     "end": "2027-01-18",
+     "notes": "",
+     "source": "https://fw.ky.gov/Hunt/Pages/ky-hunting-fishing-seasons-planner.aspx"
+    },
+    {
+     "id": "ky-deer-youth",
+     "species": "deer",
+     "name": "Youth-Only Firearms Deer",
+     "start": "2026-10-10",
+     "end": "2026-10-18",
+     "notes": "",
+     "source": "https://fw.ky.gov/Hunt/Pages/ky-hunting-fishing-seasons-planner.aspx"
+    },
+    {
+     "id": "ky-deer-muzzleloader-early",
+     "species": "deer",
+     "name": "Early Muzzleloader Deer",
+     "start": "2026-10-17",
+     "end": "2026-10-18",
+     "notes": "",
+     "source": "https://fw.ky.gov/Hunt/Pages/ky-hunting-fishing-seasons-planner.aspx"
+    },
+    {
+     "id": "ky-turkey-fall-shotgun",
+     "species": "turkey",
+     "name": "Fall Turkey Shotgun",
+     "start": "2026-10-24",
+     "end": "2026-10-30",
+     "notes": "Second segment Dec. 5–11.",
+     "source": "https://fw.ky.gov/Hunt/Pages/ky-hunting-fishing-seasons-planner.aspx"
+    },
+    {
+     "id": "ky-deer-firearms",
+     "species": "deer",
+     "name": "Modern Firearms Deer",
+     "start": "2026-11-14",
+     "end": "2026-11-29",
+     "notes": "",
+     "source": "https://fw.ky.gov/Hunt/Pages/ky-hunting-fishing-seasons-planner.aspx"
+    },
+    {
+     "id": "ky-deer-muzzleloader-late",
+     "species": "deer",
+     "name": "Late Muzzleloader Deer",
+     "start": "2026-12-12",
+     "end": "2026-12-20",
+     "notes": "",
+     "source": "https://fw.ky.gov/Hunt/Pages/ky-hunting-fishing-seasons-planner.aspx"
+    },
+    {
+     "id": "ky-bear-firearms",
+     "species": "bear",
+     "name": "Bear Firearms",
+     "start": "2026-12-12",
+     "end": "2026-12-16",
+     "notes": "Zone 1 closes Dec. 14; Zones 2 and 3 close Dec. 16.",
+     "source": "https://fw.ky.gov/Hunt/Pages/ky-hunting-fishing-seasons-planner.aspx"
+    },
+    {
+     "id": "ky-deer-youth-free",
+     "species": "deer",
+     "name": "Free Youth Weekend",
+     "start": "2026-12-26",
+     "end": "2026-12-27",
+     "notes": "",
+     "source": "https://fw.ky.gov/Hunt/Pages/ky-hunting-fishing-seasons-planner.aspx"
+    }
+   ]
+  },
+  {
+   "state": "LA",
+   "name": "Louisiana",
+   "agency": "Louisiana Department of Wildlife and Fisheries",
+   "regulationsURL": "https://www.wlf.louisiana.gov/",
+   "verified": false,
+   "seasons": []
+  },
+  {
+   "state": "MA",
+   "name": "Massachusetts",
+   "agency": "MassWildlife",
+   "regulationsURL": "https://www.mass.gov/info-details/hunting-seasons",
+   "verified": false,
+   "seasons": []
+  },
+  {
+   "state": "MD",
+   "name": "Maryland",
+   "agency": "Maryland DNR Wildlife and Heritage Service",
+   "regulationsURL": "https://dnr.maryland.gov/wildlife/",
+   "verified": false,
+   "seasons": []
+  },
+  {
+   "state": "ME",
+   "name": "Maine",
+   "agency": "Maine Department of Inland Fisheries and Wildlife",
+   "regulationsURL": "https://www.maine.gov/ifw/hunting-trapping/hunting/laws-rules/season-dates-bag-limits.html",
+   "verified": false,
+   "seasons": []
+  },
+  {
+   "state": "MI",
+   "name": "Michigan",
+   "agency": "Michigan DNR",
+   "regulationsURL": "https://www.michigan.gov/dnr/managing-resources/laws/regulations/deer/season-dates-and-bag-limits",
+   "verified": false,
+   "seasons": []
+  },
+  {
+   "state": "MN",
+   "name": "Minnesota",
+   "agency": "Minnesota DNR",
+   "regulationsURL": "https://dnr.state.mn.us/hunting/seasons.html",
+   "checked": "2026-12-10",
+   "verified": true,
+   "seasons": [
+    {
+     "id": "mn-bear",
+     "species": "bear",
+     "name": "Bear",
+     "start": "2026-09-01",
+     "end": "2026-10-18",
+     "notes": "Permit areas and no-quota area.",
+     "source": "https://dnr.state.mn.us/hunting/seasons.html"
+    },
+    {
+     "id": "mn-deer-archery",
+     "species": "deer",
+     "name": "Archery Deer",
+     "start": "2026-09-19",
+     "end": "2026-12-31",
+     "notes": "Statewide.",
+     "source": "https://dnr.state.mn.us/hunting/seasons.html"
+    },
+    {
+     "id": "mn-turkey-fall",
+     "species": "turkey",
+     "name": "Fall Turkey",
+     "start": "2026-10-03",
+     "end": "2026-11-01",
+     "notes": "Any open permit area.",
+     "source": "https://www.dnr.state.mn.us/hunting/turkey/index.html"
+    },
+    {
+     "id": "mn-deer-youth",
+     "species": "deer",
+     "name": "Youth Deer",
+     "start": "2026-10-15",
+     "end": "2026-10-18",
+     "notes": "Statewide.",
+     "source": "https://dnr.state.mn.us/hunting/seasons.html"
+    },
+    {
+     "id": "mn-deer-firearm-a-100",
+     "species": "deer",
+     "name": "Firearm Deer A (100 Series)",
+     "start": "2026-11-07",
+     "end": "2026-11-22",
+     "notes": "100 Series permit areas.",
+     "source": "https://dnr.state.mn.us/hunting/seasons.html"
+    },
+    {
+     "id": "mn-deer-firearm-a-200",
+     "species": "deer",
+     "name": "Firearm Deer A (200 & 300 Series)",
+     "start": "2026-11-07",
+     "end": "2026-11-15",
+     "notes": "200 and 300 Series permit areas.",
+     "source": "https://dnr.state.mn.us/hunting/seasons.html"
+    },
+    {
+     "id": "mn-deer-firearm-b",
+     "species": "deer",
+     "name": "Firearm Deer B (300 Series)",
+     "start": "2026-11-21",
+     "end": "2026-11-29",
+     "notes": "300 Series permit areas.",
+     "source": "https://dnr.state.mn.us/hunting/seasons.html"
+    },
+    {
+     "id": "mn-deer-muzzleloader",
+     "species": "deer",
+     "name": "Muzzleloader Deer",
+     "start": "2026-11-28",
+     "end": "2026-12-13",
+     "notes": "Statewide.",
+     "source": "https://dnr.state.mn.us/hunting/seasons.html"
+    }
+   ]
+  },
+  {
+   "state": "MO",
+   "name": "Missouri",
+   "agency": "Missouri Department of Conservation",
+   "regulationsURL": "https://mdc.mo.gov/newsroom/mdc-sets-deer-turkey-hunting-dates-2026-2027-seasons",
+   "checked": "2026-12-10",
+   "verified": true,
+   "seasons": [
+    {
+     "id": "mo-deer-archery",
+     "species": "deer",
+     "name": "Archery Deer",
+     "start": "2026-09-15",
+     "end": "2026-11-13",
+     "notes": "Reopens Nov. 25 – Jan. 15.",
+     "source": "https://mdc.mo.gov/newsroom/mdc-sets-deer-turkey-hunting-dates-2026-2027-seasons"
+    },
+    {
+     "id": "mo-deer-early-antlerless",
+     "species": "deer",
+     "name": "Firearms Early Antlerless",
+     "start": "2026-10-09",
+     "end": "2026-10-11",
+     "notes": "Open counties only.",
+     "source": "https://mdc.mo.gov/newsroom/mdc-sets-deer-turkey-hunting-dates-2026-2027-seasons"
+    },
+    {
+     "id": "mo-deer-youth-early",
+     "species": "deer",
+     "name": "Firearms Early Youth",
+     "start": "2026-10-24",
+     "end": "2026-10-25",
+     "notes": "",
+     "source": "https://mdc.mo.gov/newsroom/mdc-sets-deer-turkey-hunting-dates-2026-2027-seasons"
+    },
+    {
+     "id": "mo-deer-november",
+     "species": "deer",
+     "name": "Firearms November Portion",
+     "start": "2026-11-14",
+     "end": "2026-11-24",
+     "notes": "",
+     "source": "https://mdc.mo.gov/newsroom/mdc-sets-deer-turkey-hunting-dates-2026-2027-seasons"
+    },
+    {
+     "id": "mo-deer-archery-late",
+     "species": "deer",
+     "name": "Archery Deer (Late)",
+     "start": "2026-11-25",
+     "end": "2027-01-15",
+     "notes": "",
+     "source": "https://mdc.mo.gov/newsroom/mdc-sets-deer-turkey-hunting-dates-2026-2027-seasons"
+    },
+    {
+     "id": "mo-deer-youth-late",
+     "species": "deer",
+     "name": "Firearms Late Youth",
+     "start": "2026-11-27",
+     "end": "2026-11-29",
+     "notes": "",
+     "source": "https://mdc.mo.gov/newsroom/mdc-sets-deer-turkey-hunting-dates-2026-2027-seasons"
+    },
+    {
+     "id": "mo-deer-late-antlerless",
+     "species": "deer",
+     "name": "Firearms Late Antlerless",
+     "start": "2026-12-05",
+     "end": "2026-12-13",
+     "notes": "Open counties only.",
+     "source": "https://mdc.mo.gov/newsroom/mdc-sets-deer-turkey-hunting-dates-2026-2027-seasons"
+    },
+    {
+     "id": "mo-deer-alternative",
+     "species": "deer",
+     "name": "Firearms Alternative Methods",
+     "start": "2026-12-26",
+     "end": "2027-01-05",
+     "notes": "",
+     "source": "https://mdc.mo.gov/newsroom/mdc-sets-deer-turkey-hunting-dates-2026-2027-seasons"
+    },
+    {
+     "id": "mo-turkey-fall-archery",
+     "species": "turkey",
+     "name": "Fall Archery Turkey",
+     "start": "2026-09-15",
+     "end": "2027-01-15",
+     "notes": "Closed Nov. 14–24.",
+     "source": "https://mdc.mo.gov/newsroom/mdc-sets-deer-turkey-hunting-dates-2026-2027-seasons"
+    },
+    {
+     "id": "mo-turkey-fall-firearms",
+     "species": "turkey",
+     "name": "Fall Firearms Turkey",
+     "start": "2026-10-01",
+     "end": "2026-10-31",
+     "notes": "Open counties only.",
+     "source": "https://mdc.mo.gov/newsroom/mdc-sets-deer-turkey-hunting-dates-2026-2027-seasons"
+    }
+   ]
+  },
+  {
+   "state": "MS",
+   "name": "Mississippi",
+   "agency": "Mississippi Department of Wildlife, Fisheries, and Parks",
+   "regulationsURL": "https://www.mdwfp.com/",
+   "verified": false,
+   "seasons": []
+  },
+  {
+   "state": "MT",
+   "name": "Montana",
+   "agency": "Montana Fish, Wildlife & Parks",
+   "regulationsURL": "https://fwp.mt.gov/hunt/regulations/deer",
+   "checked": "2026-12-10",
+   "verified": true,
+   "seasons": [
+    {
+     "id": "mt-deer-archery",
+     "species": "deer",
+     "name": "Deer Archery",
+     "start": "2026-09-05",
+     "end": "2026-10-18",
+     "notes": "General season; check your hunting district.",
+     "source": "https://fwp.mt.gov/hunt/regulations/deer"
+    },
+    {
+     "id": "mt-deer-youth",
+     "species": "deer",
+     "name": "Youth Deer",
+     "start": "2026-10-15",
+     "end": "2026-10-16",
+     "notes": "",
+     "source": "https://fwp.mt.gov/hunt/regulations/deer"
+    },
+    {
+     "id": "mt-deer-general",
+     "species": "deer",
+     "name": "General Deer (Rifle)",
+     "start": "2026-10-24",
+     "end": "2026-11-29",
+     "notes": "Backcountry HDs 150, 280, 316 open Sept. 15.",
+     "source": "https://fwp.mt.gov/hunt/regulations/deer"
+    },
+    {
+     "id": "mt-deer-muzzleloader",
+     "species": "deer",
+     "name": "Deer Muzzleloader",
+     "start": "2026-12-12",
+     "end": "2026-12-20",
+     "notes": "",
+     "source": "https://fwp.mt.gov/hunt/regulations/deer"
+    }
+   ]
+  },
+  {
+   "state": "NC",
+   "name": "North Carolina",
+   "agency": "N.C. Wildlife Resources Commission",
+   "regulationsURL": "https://www.ncwildlife.gov/regulations/2026-2027-season-dates-glance/download",
+   "checked": "2026-12-10",
+   "verified": true,
+   "seasons": [
+    {
+     "id": "nc-deer-archery-east",
+     "species": "deer",
+     "name": "Deer Archery (Northeastern & Southeastern)",
+     "start": "2026-09-12",
+     "end": "2026-10-02",
+     "notes": "",
+     "source": "https://www.ncwildlife.gov/regulations/2026-2027-season-dates-glance/download"
+    },
+    {
+     "id": "nc-deer-archery-central",
+     "species": "deer",
+     "name": "Deer Archery (Central)",
+     "start": "2026-09-12",
+     "end": "2026-10-30",
+     "notes": "Also the Northwestern CWD area.",
+     "source": "https://www.ncwildlife.gov/regulations/2026-2027-season-dates-glance/download"
+    },
+    {
+     "id": "nc-deer-archery-northwest",
+     "species": "deer",
+     "name": "Deer Archery (Northwestern)",
+     "start": "2026-09-12",
+     "end": "2026-11-06",
+     "notes": "",
+     "source": "https://www.ncwildlife.gov/regulations/2026-2027-season-dates-glance/download"
+    },
+    {
+     "id": "nc-deer-archery-west",
+     "species": "deer",
+     "name": "Deer Archery (Western)",
+     "start": "2026-09-12",
+     "end": "2026-11-13",
+     "notes": "",
+     "source": "https://www.ncwildlife.gov/regulations/2026-2027-season-dates-glance/download"
+    },
+    {
+     "id": "nc-deer-blackpowder-east",
+     "species": "deer",
+     "name": "Deer Blackpowder (Northeastern & Southeastern)",
+     "start": "2026-10-03",
+     "end": "2026-10-16",
+     "notes": "",
+     "source": "https://www.ncwildlife.gov/regulations/2026-2027-season-dates-glance/download"
+    },
+    {
+     "id": "nc-deer-gun-east",
+     "species": "deer",
+     "name": "Deer Gun (Northeastern & Southeastern)",
+     "start": "2026-10-17",
+     "end": "2027-01-01",
+     "notes": "",
+     "source": "https://www.ncwildlife.gov/regulations/2026-2027-season-dates-glance/download"
+    },
+    {
+     "id": "nc-deer-blackpowder-central",
+     "species": "deer",
+     "name": "Deer Blackpowder (Central)",
+     "start": "2026-10-31",
+     "end": "2026-11-13",
+     "notes": "",
+     "source": "https://www.ncwildlife.gov/regulations/2026-2027-season-dates-glance/download"
+    },
+    {
+     "id": "nc-deer-blackpowder-northwest",
+     "species": "deer",
+     "name": "Deer Blackpowder (Northwestern)",
+     "start": "2026-11-07",
+     "end": "2026-11-20",
+     "notes": "",
+     "source": "https://www.ncwildlife.gov/regulations/2026-2027-season-dates-glance/download"
+    },
+    {
+     "id": "nc-deer-gun-central",
+     "species": "deer",
+     "name": "Deer Gun (Central)",
+     "start": "2026-11-14",
+     "end": "2027-01-01",
+     "notes": "Also the Northwestern CWD area.",
+     "source": "https://www.ncwildlife.gov/regulations/2026-2027-season-dates-glance/download"
+    },
+    {
+     "id": "nc-deer-blackpowder-west",
+     "species": "deer",
+     "name": "Deer Blackpowder (Western)",
+     "start": "2026-11-14",
+     "end": "2026-11-27",
+     "notes": "",
+     "source": "https://www.ncwildlife.gov/regulations/2026-2027-season-dates-glance/download"
+    },
+    {
+     "id": "nc-deer-gun-northwest",
+     "species": "deer",
+     "name": "Deer Gun (Northwestern)",
+     "start": "2026-11-21",
+     "end": "2027-01-01",
+     "notes": "",
+     "source": "https://www.ncwildlife.gov/regulations/2026-2027-season-dates-glance/download"
+    },
+    {
+     "id": "nc-deer-gun-west",
+     "species": "deer",
+     "name": "Deer Gun (Western)",
+     "start": "2026-11-28",
+     "end": "2027-01-01",
+     "notes": "Antlerless days vary by county.",
+     "source": "https://www.ncwildlife.gov/regulations/2026-2027-season-dates-glance/download"
+    },
+    {
+     "id": "nc-bear-mountain",
+     "species": "bear",
+     "name": "Bear (Mountain Unit)",
+     "start": "2026-10-03",
+     "end": "2026-11-21",
+     "notes": "Reopens Dec. 12 – Jan. 1. Other bear units differ.",
+     "source": "https://www.ncwildlife.gov/regulations/2026-2027-season-dates-glance/download"
+    },
+    {
+     "id": "nc-turkey-spring-youth",
+     "species": "turkey",
+     "name": "Youth Spring Turkey",
+     "start": "2027-04-10",
+     "end": "2027-04-11",
+     "notes": "Male or bearded turkeys only.",
+     "source": "https://www.ncwildlife.gov/regulations/2026-2027-season-dates-glance/download"
+    },
+    {
+     "id": "nc-turkey-spring",
+     "species": "turkey",
+     "name": "Spring Turkey",
+     "start": "2027-04-17",
+     "end": "2027-05-15",
+     "notes": "Statewide; male or bearded turkeys only.",
+     "source": "https://www.ncwildlife.gov/regulations/2026-2027-season-dates-glance/download"
+    }
+   ]
+  },
+  {
+   "state": "ND",
+   "name": "North Dakota",
+   "agency": "North Dakota Game and Fish",
+   "regulationsURL": "https://gf.nd.gov/hunting/season-dates",
+   "checked": "2026-12-10",
+   "verified": true,
+   "seasons": [
+    {
+     "id": "nd-deer-bow",
+     "species": "deer",
+     "name": "Deer Bow",
+     "start": "2026-09-04",
+     "end": "2027-01-03",
+     "notes": "Statewide. Nonresidents: private land only for the first 9½ days.",
+     "source": "https://gf.nd.gov/hunting/season-dates"
+    },
+    {
+     "id": "nd-turkey-fall",
+     "species": "turkey",
+     "name": "Fall Turkey",
+     "start": "2026-10-10",
+     "end": "2027-01-03",
+     "notes": "All open units.",
+     "source": "https://gf.nd.gov/hunting/season-dates"
+    },
+    {
+     "id": "nd-deer-gun",
+     "species": "deer",
+     "name": "Deer Gun",
+     "start": "2026-11-06",
+     "end": "2026-11-22",
+     "notes": "All units. Opens at noon.",
+     "source": "https://gf.nd.gov/hunting/season-dates"
+    },
+    {
+     "id": "nd-deer-muzzleloader",
+     "species": "deer",
+     "name": "Deer Muzzleloader",
+     "start": "2026-11-27",
+     "end": "2026-12-13",
+     "notes": "White-tailed deer only.",
+     "source": "https://gf.nd.gov/hunting/season-dates"
+    }
+   ]
+  },
+  {
+   "state": "NE",
+   "name": "Nebraska",
+   "agency": "Nebraska Game and Parks",
+   "regulationsURL": "https://outdoornebraska.gov/hunt/deer/",
+   "verified": false,
+   "seasons": []
+  },
+  {
+   "state": "NH",
+   "name": "New Hampshire",
+   "agency": "New Hampshire Fish and Game",
+   "regulationsURL": "https://wildlife.nh.gov/hunting-nh/dates-and-seasons",
+   "verified": false,
+   "seasons": []
+  },
+  {
+   "state": "NJ",
+   "name": "New Jersey",
+   "agency": "New Jersey Fish & Wildlife",
+   "regulationsURL": "https://dep.nj.gov/njfw/hunting/deer-hunting-season-dates/",
+   "verified": false,
+   "seasons": []
+  },
+  {
+   "state": "NM",
+   "name": "New Mexico",
+   "agency": "New Mexico Department of Game and Fish",
+   "regulationsURL": "https://wildlife.dgf.nm.gov/hunting/",
+   "verified": false,
+   "seasons": []
+  },
+  {
+   "state": "NV",
+   "name": "Nevada",
+   "agency": "Nevada Department of Wildlife",
+   "regulationsURL": "https://www.ndow.org/",
+   "verified": false,
+   "seasons": []
+  },
+  {
+   "state": "NY",
+   "name": "New York",
+   "agency": "NYS DEC",
+   "regulationsURL": "https://dec.ny.gov/things-to-do/hunting/deer-bear/regulations",
+   "verified": false,
+   "seasons": []
+  },
+  {
+   "state": "OH",
+   "name": "Ohio",
+   "agency": "Ohio Division of Wildlife",
+   "regulationsURL": "https://ohiodnr.gov/buy-and-apply/hunting-fishing-boating/hunting-resources",
+   "checked": "2026-12-10",
+   "verified": true,
+   "seasons": [
+    {
+     "id": "oh-deer-archery",
+     "species": "deer",
+     "name": "Archery Deer",
+     "start": "2026-09-26",
+     "end": "2027-02-07",
+     "notes": "Statewide. Disease surveillance area opens Sept. 12.",
+     "source": "https://dam.assets.ohio.gov/image/upload/ohiodnr.gov/documents/wildlife/news/2026-27_Hunting_Seasons.pdf"
+    },
+    {
+     "id": "oh-deer-youth",
+     "species": "deer",
+     "name": "Youth Deer Gun",
+     "start": "2026-11-21",
+     "end": "2026-11-22",
+     "notes": "Statewide.",
+     "source": "https://dam.assets.ohio.gov/image/upload/ohiodnr.gov/documents/wildlife/news/2026-27_Hunting_Seasons.pdf"
+    },
+    {
+     "id": "oh-deer-gun",
+     "species": "deer",
+     "name": "Deer Gun",
+     "start": "2026-11-30",
+     "end": "2026-12-06",
+     "notes": "Statewide.",
+     "source": "https://dam.assets.ohio.gov/image/upload/ohiodnr.gov/documents/wildlife/news/2026-27_Hunting_Seasons.pdf"
+    },
+    {
+     "id": "oh-deer-gun-bonus",
+     "species": "deer",
+     "name": "Deer Gun (Bonus Weekend)",
+     "start": "2026-12-19",
+     "end": "2026-12-20",
+     "notes": "Statewide.",
+     "source": "https://dam.assets.ohio.gov/image/upload/ohiodnr.gov/documents/wildlife/news/2026-27_Hunting_Seasons.pdf"
+    },
+    {
+     "id": "oh-deer-muzzleloader",
+     "species": "deer",
+     "name": "Deer Muzzleloader",
+     "start": "2027-01-02",
+     "end": "2027-01-05",
+     "notes": "Statewide.",
+     "source": "https://dam.assets.ohio.gov/image/upload/ohiodnr.gov/documents/wildlife/news/2026-27_Hunting_Seasons.pdf"
+    },
+    {
+     "id": "oh-turkey-fall",
+     "species": "turkey",
+     "name": "Fall Turkey",
+     "start": "2026-10-01",
+     "end": "2026-10-25",
+     "notes": "70 counties.",
+     "source": "https://dam.assets.ohio.gov/image/upload/ohiodnr.gov/documents/wildlife/news/2026-27_Hunting_Seasons.pdf"
+    }
+   ]
+  },
+  {
+   "state": "OK",
+   "name": "Oklahoma",
+   "agency": "Oklahoma Department of Wildlife Conservation",
+   "regulationsURL": "https://www.wildlifedepartment.com/hunting/seasons",
+   "checked": "2026-12-10",
+   "verified": true,
+   "seasons": [
+    {
+     "id": "ok-deer-archery",
+     "species": "deer",
+     "name": "Deer Archery",
+     "start": "2026-10-01",
+     "end": "2027-01-15",
+     "notes": "",
+     "source": "https://www.wildlifedepartment.com/hunting/seasons"
+    },
+    {
+     "id": "ok-bear-archery",
+     "species": "bear",
+     "name": "Bear Archery",
+     "start": "2026-10-01",
+     "end": "2026-10-18",
+     "notes": "",
+     "source": "https://www.wildlifedepartment.com/hunting/seasons"
+    },
+    {
+     "id": "ok-turkey-fall-archery",
+     "species": "turkey",
+     "name": "Fall Turkey Archery",
+     "start": "2026-10-01",
+     "end": "2027-01-15",
+     "notes": "",
+     "source": "https://www.wildlifedepartment.com/hunting/seasons"
+    },
+    {
+     "id": "ok-deer-youth",
+     "species": "deer",
+     "name": "Youth Deer Gun",
+     "start": "2026-10-16",
+     "end": "2026-10-18",
+     "notes": "",
+     "source": "https://www.wildlifedepartment.com/hunting/seasons"
+    },
+    {
+     "id": "ok-deer-muzzleloader",
+     "species": "deer",
+     "name": "Deer Muzzleloader",
+     "start": "2026-10-24",
+     "end": "2026-11-01",
+     "notes": "",
+     "source": "https://www.wildlifedepartment.com/hunting/seasons"
+    },
+    {
+     "id": "ok-bear-muzzleloader",
+     "species": "bear",
+     "name": "Bear Muzzleloader",
+     "start": "2026-10-24",
+     "end": "2026-11-01",
+     "notes": "",
+     "source": "https://www.wildlifedepartment.com/hunting/seasons"
+    },
+    {
+     "id": "ok-turkey-fall-gun",
+     "species": "turkey",
+     "name": "Fall Turkey Gun",
+     "start": "2026-10-31",
+     "end": "2026-11-20",
+     "notes": "",
+     "source": "https://www.wildlifedepartment.com/hunting/seasons"
+    },
+    {
+     "id": "ok-deer-gun",
+     "species": "deer",
+     "name": "Deer Gun",
+     "start": "2026-11-21",
+     "end": "2026-12-06",
+     "notes": "",
+     "source": "https://www.wildlifedepartment.com/hunting/seasons"
+    },
+    {
+     "id": "ok-deer-holiday",
+     "species": "deer",
+     "name": "Holiday Antlerless Deer Gun",
+     "start": "2026-12-18",
+     "end": "2026-12-31",
+     "notes": "Antlerless only.",
+     "source": "https://www.wildlifedepartment.com/hunting/seasons"
+    },
+    {
+     "id": "ok-turkey-spring-youth",
+     "species": "turkey",
+     "name": "Youth Spring Turkey",
+     "start": "2027-04-10",
+     "end": "2027-04-11",
+     "notes": "",
+     "source": "https://www.wildlifedepartment.com/hunting/seasons"
+    },
+    {
+     "id": "ok-turkey-spring",
+     "species": "turkey",
+     "name": "Spring Turkey",
+     "start": "2027-04-16",
+     "end": "2027-05-16",
+     "notes": "",
+     "source": "https://www.wildlifedepartment.com/hunting/seasons"
+    }
+   ]
+  },
+  {
+   "state": "OR",
+   "name": "Oregon",
+   "agency": "Oregon Department of Fish and Wildlife",
+   "regulationsURL": "https://myodfw.com/big-game-hunting/seasons",
+   "verified": false,
+   "seasons": []
+  },
+  {
+   "state": "PA",
+   "name": "Pennsylvania",
+   "agency": "Pennsylvania Game Commission",
+   "regulationsURL": "https://www.pa.gov/agencies/pgc/huntingandtrapping/regulations/seasons-and-bag-limits",
+   "checked": "2026-12-10",
+   "verified": true,
+   "seasons": [
+    {
+     "id": "pa-deer-archery",
+     "species": "deer",
+     "name": "Archery Deer",
+     "start": "2026-10-03",
+     "end": "2026-11-20",
+     "notes": "Statewide. WMUs 2B, 5C and 5D open earlier: Sept. 19 – Nov. 27.",
+     "source": "https://www.pa.gov/agencies/pgc/huntingandtrapping/regulations/seasons-and-bag-limits"
+    },
+    {
+     "id": "pa-deer-muzzleloader",
+     "species": "deer",
+     "name": "Antlerless Muzzleloader Deer",
+     "start": "2026-10-17",
+     "end": "2026-10-25",
+     "notes": "Statewide, antlerless only.",
+     "source": "https://www.pa.gov/agencies/pgc/huntingandtrapping/regulations/seasons-and-bag-limits"
+    },
+    {
+     "id": "pa-deer-rifle",
+     "species": "deer",
+     "name": "Regular Firearms Deer",
+     "start": "2026-11-28",
+     "end": "2026-12-13",
+     "notes": "Statewide, antlered and antlerless.",
+     "source": "https://www.pa.gov/agencies/pgc/huntingandtrapping/regulations/seasons-and-bag-limits"
+    },
+    {
+     "id": "pa-deer-late-archery",
+     "species": "deer",
+     "name": "Late Archery Deer",
+     "start": "2026-12-26",
+     "end": "2027-01-24",
+     "notes": "Statewide.",
+     "source": "https://www.pa.gov/agencies/pgc/huntingandtrapping/regulations/seasons-and-bag-limits"
+    },
+    {
+     "id": "pa-deer-flintlock",
+     "species": "deer",
+     "name": "Flintlock Deer",
+     "start": "2026-12-26",
+     "end": "2027-01-24",
+     "notes": "Statewide, antlered or antlerless.",
+     "source": "https://www.pa.gov/agencies/pgc/huntingandtrapping/regulations/seasons-and-bag-limits"
+    },
+    {
+     "id": "pa-bear-muzzleloader",
+     "species": "bear",
+     "name": "Muzzleloader Bear",
+     "start": "2026-10-22",
+     "end": "2026-10-25",
+     "notes": "Statewide.",
+     "source": "https://www.pa.gov/agencies/pgc/huntingandtrapping/regulations/seasons-and-bag-limits"
+    },
+    {
+     "id": "pa-bear-rifle",
+     "species": "bear",
+     "name": "Regular Firearms Bear",
+     "start": "2026-11-21",
+     "end": "2026-11-24",
+     "notes": "Statewide. Extended bear seasons run in some WMUs after this.",
+     "source": "https://www.pa.gov/agencies/pgc/huntingandtrapping/regulations/seasons-and-bag-limits"
+    },
+    {
+     "id": "pa-turkey-fall",
+     "species": "turkey",
+     "name": "Fall Turkey",
+     "start": "2026-10-31",
+     "end": "2026-11-27",
+     "notes": "Opens Oct. 31; closing date varies by WMU (Nov. 3 to Nov. 27). WMUs 5C and 5D are closed.",
+     "source": "https://www.pa.gov/agencies/pgc/huntingandtrapping/regulations/seasons-and-bag-limits"
+    },
+    {
+     "id": "pa-turkey-spring-youth",
+     "species": "turkey",
+     "name": "Spring Gobbler (Junior/Mentored)",
+     "start": "2027-04-24",
+     "end": "2027-04-25",
+     "notes": "One bird; hunt ends at noon.",
+     "source": "https://www.pa.gov/agencies/pgc/huntingandtrapping/regulations/seasons-and-bag-limits"
+    },
+    {
+     "id": "pa-turkey-spring",
+     "species": "turkey",
+     "name": "Spring Gobbler",
+     "start": "2027-05-01",
+     "end": "2027-05-31",
+     "notes": "Hunting hours change mid-season; see regulations.",
+     "source": "https://www.pa.gov/agencies/pgc/huntingandtrapping/regulations/seasons-and-bag-limits"
+    }
+   ]
+  },
+  {
+   "state": "RI",
+   "name": "Rhode Island",
+   "agency": "Rhode Island DEM Fish & Wildlife",
+   "regulationsURL": "https://dem.ri.gov/natural-resources-bureau/fish-wildlife/hunting-trapping",
+   "verified": false,
+   "seasons": []
+  },
+  {
+   "state": "SC",
+   "name": "South Carolina",
+   "agency": "South Carolina DNR",
+   "regulationsURL": "https://www.dnr.sc.gov/hunting.html",
+   "verified": false,
+   "seasons": []
+  },
+  {
+   "state": "SD",
+   "name": "South Dakota",
+   "agency": "South Dakota Game, Fish and Parks",
+   "regulationsURL": "https://gfp.sd.gov/events/keydates/",
+   "checked": "2026-12-10",
+   "verified": true,
+   "seasons": [
+    {
+     "id": "sd-deer-archery",
+     "species": "deer",
+     "name": "Deer Archery",
+     "start": "2026-09-01",
+     "end": "2027-01-01",
+     "notes": "",
+     "source": "https://gfp.sd.gov/events/keydates/"
+    },
+    {
+     "id": "sd-deer-black-hills",
+     "species": "deer",
+     "name": "Black Hills Deer",
+     "start": "2026-11-01",
+     "end": "2026-11-30",
+     "notes": "",
+     "source": "https://gfp.sd.gov/events/keydates/"
+    },
+    {
+     "id": "sd-turkey-fall-prairie",
+     "species": "turkey",
+     "name": "Fall Prairie Turkey",
+     "start": "2026-11-01",
+     "end": "2027-01-31",
+     "notes": "",
+     "source": "https://gfp.sd.gov/events/keydates/"
+    },
+    {
+     "id": "sd-deer-west-river",
+     "species": "deer",
+     "name": "West River Deer",
+     "start": "2026-11-14",
+     "end": "2026-11-29",
+     "notes": "",
+     "source": "https://gfp.sd.gov/events/keydates/"
+    },
+    {
+     "id": "sd-deer-east-river",
+     "species": "deer",
+     "name": "East River Deer",
+     "start": "2026-11-21",
+     "end": "2026-12-06",
+     "notes": "",
+     "source": "https://gfp.sd.gov/events/keydates/"
+    },
+    {
+     "id": "sd-deer-muzzleloader",
+     "species": "deer",
+     "name": "Deer Muzzleloader",
+     "start": "2026-12-01",
+     "end": "2027-01-01",
+     "notes": "",
+     "source": "https://gfp.sd.gov/events/keydates/"
+    }
+   ]
+  },
+  {
+   "state": "TN",
+   "name": "Tennessee",
+   "agency": "Tennessee Wildlife Resources Agency",
+   "regulationsURL": "https://www.tn.gov/twra/hunting/tennessee-hunting-seasons-summary.html",
+   "verified": false,
+   "seasons": []
+  },
+  {
+   "state": "TX",
+   "name": "Texas",
+   "agency": "Texas Parks and Wildlife",
+   "regulationsURL": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates",
+   "checked": "2026-12-10",
+   "verified": true,
+   "seasons": [
+    {
+     "id": "tx-deer-archery",
+     "species": "deer",
+     "name": "Archery White-tailed Deer",
+     "start": "2026-10-03",
+     "end": "2026-11-06",
+     "notes": "252 of 254 counties.",
+     "source": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates"
+    },
+    {
+     "id": "tx-deer-youth-early",
+     "species": "deer",
+     "name": "Youth-Only Deer (Early)",
+     "start": "2026-10-30",
+     "end": "2026-11-01",
+     "notes": "",
+     "source": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates"
+    },
+    {
+     "id": "tx-deer-general-north",
+     "species": "deer",
+     "name": "General Deer (North Zone)",
+     "start": "2026-11-07",
+     "end": "2027-01-03",
+     "notes": "",
+     "source": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates"
+    },
+    {
+     "id": "tx-deer-general-south",
+     "species": "deer",
+     "name": "General Deer (South Zone)",
+     "start": "2026-11-07",
+     "end": "2027-01-17",
+     "notes": "",
+     "source": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates"
+    },
+    {
+     "id": "tx-deer-late-north",
+     "species": "deer",
+     "name": "Special Late Deer (North Zone)",
+     "start": "2027-01-04",
+     "end": "2027-01-17",
+     "notes": "",
+     "source": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates"
+    },
+    {
+     "id": "tx-deer-muzzleloader",
+     "species": "deer",
+     "name": "Muzzleloader-Only Deer",
+     "start": "2027-01-04",
+     "end": "2027-01-17",
+     "notes": "90 of 254 counties.",
+     "source": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates"
+    },
+    {
+     "id": "tx-deer-late-south",
+     "species": "deer",
+     "name": "Special Late Deer (South Zone)",
+     "start": "2027-01-18",
+     "end": "2027-01-31",
+     "notes": "",
+     "source": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates"
+    },
+    {
+     "id": "tx-turkey-fall-north",
+     "species": "turkey",
+     "name": "Fall Turkey (North Zone)",
+     "start": "2026-11-07",
+     "end": "2027-01-03",
+     "notes": "",
+     "source": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates"
+    },
+    {
+     "id": "tx-turkey-fall-south",
+     "species": "turkey",
+     "name": "Fall Turkey (South Zone)",
+     "start": "2026-11-07",
+     "end": "2027-01-17",
+     "notes": "Brooks, Kenedy, Kleberg and Willacy counties run to Feb. 28.",
+     "source": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates"
+    },
+    {
+     "id": "tx-turkey-spring-south",
+     "species": "turkey",
+     "name": "Spring Turkey (South Zone)",
+     "start": "2027-03-20",
+     "end": "2027-05-02",
+     "notes": "",
+     "source": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates"
+    },
+    {
+     "id": "tx-turkey-spring-north",
+     "species": "turkey",
+     "name": "Spring Turkey (North Zone)",
+     "start": "2027-04-03",
+     "end": "2027-05-16",
+     "notes": "",
+     "source": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates"
+    },
+    {
+     "id": "tx-turkey-spring-east",
+     "species": "turkey",
+     "name": "Spring Turkey (East Zone)",
+     "start": "2027-04-22",
+     "end": "2027-05-14",
+     "notes": "",
+     "source": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates"
+    }
+   ]
+  },
+  {
+   "state": "UT",
+   "name": "Utah",
+   "agency": "Utah Division of Wildlife Resources",
+   "regulationsURL": "https://wildlife.utah.gov/",
+   "verified": false,
+   "seasons": []
+  },
+  {
+   "state": "VA",
+   "name": "Virginia",
+   "agency": "Virginia DWR",
+   "regulationsURL": "https://dwr.virginia.gov/hunting/regulations/deer/",
+   "verified": false,
+   "seasons": []
+  },
+  {
+   "state": "VT",
+   "name": "Vermont",
+   "agency": "Vermont Fish & Wildlife",
+   "regulationsURL": "https://vtfishandwildlife.com/hunt/hunting-and-trapping-opportunities/season-dates",
+   "verified": false,
+   "seasons": []
+  },
+  {
+   "state": "WA",
+   "name": "Washington",
+   "agency": "Washington Department of Fish and Wildlife",
+   "regulationsURL": "https://wdfw.wa.gov/hunting/regulations/summary-of-seasons/deer",
+   "verified": false,
+   "seasons": []
+  },
+  {
+   "state": "WI",
+   "name": "Wisconsin",
+   "agency": "Wisconsin DNR",
+   "regulationsURL": "https://dnr.wisconsin.gov/topic/hunt/dates",
+   "checked": "2026-12-10",
+   "verified": true,
+   "seasons": [
+    {
+     "id": "wi-deer-archery",
+     "species": "deer",
+     "name": "Archery & Crossbow Deer",
+     "start": "2026-09-12",
+     "end": "2027-01-03",
+     "notes": "Runs to Jan. 31, 2027 in metro sub-units and extended-archery counties.",
+     "source": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations/DeerSeasonDatesAndBagLimits"
+    },
+    {
+     "id": "wi-deer-youth",
+     "species": "deer",
+     "name": "Youth & Disabled Deer Hunt",
+     "start": "2026-10-10",
+     "end": "2026-10-11",
+     "notes": "",
+     "source": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations/DeerSeasonDatesAndBagLimits"
+    },
+    {
+     "id": "wi-deer-gun",
+     "species": "deer",
+     "name": "Nine-Day Gun Deer",
+     "start": "2026-11-21",
+     "end": "2026-11-29",
+     "notes": "Metro sub-units run to Dec. 9.",
+     "source": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations/DeerSeasonDatesAndBagLimits"
+    },
+    {
+     "id": "wi-deer-muzzleloader",
+     "species": "deer",
+     "name": "Muzzleloader Deer",
+     "start": "2026-11-30",
+     "end": "2026-12-09",
+     "notes": "Statewide.",
+     "source": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations/DeerSeasonDatesAndBagLimits"
+    },
+    {
+     "id": "wi-deer-antlerless",
+     "species": "deer",
+     "name": "December Antlerless-Only",
+     "start": "2026-12-10",
+     "end": "2026-12-13",
+     "notes": "",
+     "source": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations/DeerSeasonDatesAndBagLimits"
+    },
+    {
+     "id": "wi-deer-holiday",
+     "species": "deer",
+     "name": "Antlerless Holiday Hunt",
+     "start": "2026-12-24",
+     "end": "2027-01-01",
+     "notes": "Select Farmland Zone counties only.",
+     "source": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations/DeerSeasonDatesAndBagLimits"
+    },
+    {
+     "id": "wi-bear",
+     "species": "bear",
+     "name": "Bear",
+     "start": "2026-09-09",
+     "end": "2026-10-13",
+     "notes": "Method and order of dog/bait periods vary by zone; see regulations.",
+     "source": "https://dnr.wisconsin.gov/topic/hunt/dates"
+    },
+    {
+     "id": "wi-turkey-fall",
+     "species": "turkey",
+     "name": "Fall Turkey",
+     "start": "2026-09-12",
+     "end": "2027-01-03",
+     "notes": "Statewide.",
+     "source": "https://dnr.wisconsin.gov/topic/hunt/dates"
+    }
+   ]
+  },
+  {
+   "state": "WV",
+   "name": "West Virginia",
+   "agency": "West Virginia DNR",
+   "regulationsURL": "https://wvdnr.gov/hunting-seasons",
+   "checked": "2026-12-10",
+   "verified": true,
+   "seasons": [
+    {
+     "id": "wv-deer-archery",
+     "species": "deer",
+     "name": "Deer Archery & Crossbow",
+     "start": "2026-09-26",
+     "end": "2026-12-31",
+     "notes": "",
+     "source": "https://wvdnr.gov/hunting-seasons"
+    },
+    {
+     "id": "wv-bear-archery",
+     "species": "bear",
+     "name": "Bear Archery & Crossbow",
+     "start": "2026-09-26",
+     "end": "2026-12-31",
+     "notes": "",
+     "source": "https://wvdnr.gov/hunting-seasons"
+    },
+    {
+     "id": "wv-deer-youth",
+     "species": "deer",
+     "name": "Youth/Class Q/XS Deer",
+     "start": "2026-10-17",
+     "end": "2026-10-18",
+     "notes": "Also Dec. 26–27.",
+     "source": "https://wvdnr.gov/hunting-seasons"
+    },
+    {
+     "id": "wv-deer-buck-firearms",
+     "species": "deer",
+     "name": "Buck Firearms",
+     "start": "2026-11-23",
+     "end": "2026-12-06",
+     "notes": "",
+     "source": "https://wvdnr.gov/hunting-seasons"
+    },
+    {
+     "id": "wv-deer-muzzleloader",
+     "species": "deer",
+     "name": "Deer Muzzleloader",
+     "start": "2026-12-14",
+     "end": "2026-12-20",
+     "notes": "",
+     "source": "https://wvdnr.gov/hunting-seasons"
+    },
+    {
+     "id": "wv-turkey-spring-youth",
+     "species": "turkey",
+     "name": "Youth Spring Turkey",
+     "start": "2027-04-17",
+     "end": "2027-04-18",
+     "notes": "",
+     "source": "https://wvdnr.gov/hunting-seasons"
+    },
+    {
+     "id": "wv-turkey-spring",
+     "species": "turkey",
+     "name": "Spring Turkey",
+     "start": "2027-04-19",
+     "end": "2027-05-23",
+     "notes": "Bearded birds only.",
+     "source": "https://wvdnr.gov/hunting-seasons"
+    }
+   ]
+  },
+  {
+   "state": "WY",
+   "name": "Wyoming",
+   "agency": "Wyoming Game and Fish Department",
+   "regulationsURL": "https://wgfd.wyo.gov/hunting-trapping",
+   "verified": false,
+   "seasons": []
+  }
+ ]
+}
